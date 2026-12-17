@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Laguna de Bay Conservation Steward | Filipino</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+  color: #26352c;
+  background: #f5f8f2;
+}
+
+nav {
+  background: #123d2c;
+  padding: 16px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav h2 {
+  color: white;
+  font-size: 18px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 8px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #b8df9b;
+}
+
+.hero {
+  min-height: 75vh;
+  background:
+    linear-gradient(rgba(5,35,24,.72), rgba(5,35,24,.72)),
+    url("https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1600&q=80");
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 5vw, 55px);
+  margin-bottom: 15px;
+}
+
+.hero p {
+  max-width: 750px;
+  margin: auto;
+  font-size: 18px;
+}
+
+section {
+  padding: 65px 9%;
+}
+
+section h2 {
+  color: #17613e;
+  font-size: 30px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+section p {
+  margin-bottom: 18px;
+  text-align: justify;
+}
+
+.light {
+  background: white;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+  margin-top: 25px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,.08);
+}
+
+.card h3 {
+  color: #17613e;
+  margin-bottom: 12px;
+}
+
+.campaign {
+  background: #e7f0e5;
+}
+
+.highlight {
+  background: #174d35;
+  color: white;
+  text-align: center;
+  padding: 45px 20px;
+}
+
+.highlight h2 {
+  color: white;
+}
+
+.language-section {
+  text-align: center;
+  background: #dcebdc;
+  padding: 45px 20px;
+}
+
+.language-button {
+  display: inline-block;
+  background: #17613e;
+  color: white;
+  text-decoration: none;
+  padding: 14px 30px;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.language-button:hover {
+  background: #0d3927;
+  transform: translateY(-2px);
+}
+
+footer {
+  background: #102f23;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+  font-size: 14px;
+}
+
+@media(max-width: 650px) {
+  nav {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  section {
+    padding: 45px 7%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h2>LDBCS</h2>
+  <div>
+    <a href="#tungkol">Tungkol</a>
+    <a href="#misyon">Misyon at Bisyon</a>
+    <a href="#kwento">Kasaysayan</a>
+    <a href="#adbokasiya">Adbokasiya</a>
+    <a href="#kampanya">Kampanya</a>
+    <a href="#petisyon">Petisyon</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div>
+    <h1>The Laguna de Bay Conservation Steward</h1>
+    <p>
+      Sama-sama nating pangalagaan ang Laguna de Bay
+      para sa kasalukuyan at sa mga susunod na henerasyon.
+    </p>
+  </div>
+</header>
+
+<section id="tungkol">
+  <h2>Tungkol sa Amin</h2>
+
+  <p>
+    Kami ay isang pangkat na pinangungunahan ng komunidad
+    na nakatuon sa pangangalaga, pagpapanatili, at
+    pagtataguyod ng isang napapanatiling kinabukasan
+    ng Laguna de Bay.
+  </p>
+
+  <p>
+    Naniniwala kami na ang pananagutan sa pangangalaga
+    ng pinakamahahalagang likas na yaman ng Pilipinas
+    ay hindi lamang nakasalalay sa pamahalaan. Ito ay
+    isang pinagsasaluhang pananagutan na nangangailangan
+    ng aktibong pakikilahok ng mga komunidad, negosyo,
+    magsasaka, mangingisda, organisasyon, at bawat
+    indibidwal na nakikinabang sa lawa at sa mga
+    yamang taglay nito.
+  </p>
+
+  <p>
+    Sa pamamagitan ng mga kampanya para sa impormasyon
+    at kamalayan, mga inisyatibong pang-edukasyon,
+    mga gawaing boluntaryo, paglilinis ng kapaligiran,
+    at mga programang pangkomunidad, layunin naming
+    hikayatin ang mga tao na magsagawa ng makabuluhang
+    pagkilos para sa Laguna de Bay.
+  </p>
+
+  <p>
+    Hangad naming itaguyod ang responsableng pamamahala
+    ng basura, bawasan ang polusyon, protektahan ang
+    mga ekosistemang pantubig, at hikayatin ang mga
+    napapanatiling gawain na makatutulong sa
+    pangangalaga ng lawa para sa mga susunod na salinlahi.
+  </p>
+
+  <p>
+    Sama-sama, maaari tayong maging mga tagapangasiwa
+    ng lawa at makibahagi sa pagbuo ng isang mas malinis,
+    mas malusog, at mas napapanatiling kinabukasan
+    para sa Laguna de Bay.
+  </p>
+</section>
+
+<section class="light" id="misyon">
+  <h2>Aming Misyon at Bisyon</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Aming Misyon</h3>
+      <p>
+        Upang protektahan, pangalagaan, at itaguyod ang
+        napapanatiling pamamahala sa Laguna de Bay sa
+        pamamagitan ng pagbibigay-kakayahan sa mga
+        pamayanan at paghikayat sa sama-samang
+        pananagutan sa kapaligiran.
+      </p>
+      <p>
+        Sa pamamagitan ng edukasyon, adbokasiya,
+        bolunterismo, mga proyektong pangkomunidad,
+        at pakikipagtulungan, layunin naming makatulong
+        sa pangangalaga ng mga ekosistema at likas
+        na yaman ng lawa.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Aming Bisyon</h3>
+      <p>
+        Isang malinis, malusog, at masiglang Laguna de Bay
+        kung saan ang mga tao at kalikasan ay namumuhay
+        nang magkakasundo at aktibong nakikilahok ang
+        mga pamayanan sa pangangalaga ng kapaligiran.
+      </p>
+      <p>
+        Isang matatag at balanseng ekolohikal na lawa,
+        malaya sa maiiwasang polusyon, mayaman sa
+        biodiversity, at patuloy na sumusuporta sa
+        kabuhayan at kapakanan ng mga pamayanan.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="kwento">
+  <h2>Ang Aming Kuwento</h2>
+
+  <p>
+    Matagal nang mahalagang bahagi ng buhay at kabuhayan
+    ng mga komunidad na nakapaligid sa Laguna de Bay
+    ang lawa. Nagbibigay ito ng mga yamang pinagkukunan
+    ng kita ng mga mangingisda at magsasaka, nagsisilbing
+    tirahan ng iba't ibang uri ng hayop at halaman,
+    at isa ring mahalagang likas na yaman ng rehiyon.
+  </p>
+
+  <p>
+    Ngunit habang lumalaki ang mga komunidad at dumarami
+    ang mga negosyo, industriya, at gawaing
+    pang-agrikultura sa paligid ng lawa, mas tumitindi
+    rin ang mga hamong pangkapaligiran na kinakaharap nito.
+  </p>
+
+  <p>
+    Ang polusyon, hindi wastong pagtatapon ng basura,
+    at iba pang gawaing pantao ay maaaring makaapekto
+    sa kalidad ng tubig at sa mga organismong umaasa rito.
+    Ang mga suliraning ito ay hindi lamang nakaaapekto
+    sa lawa kundi pati na rin sa mga komunidad na
+    umaasa rito para sa kanilang kabuhayan.
+  </p>
+
+  <p>
+    Naniniwala kami na ang pangangalaga sa Laguna de Bay
+    ay isang pinagsasaluhang pananagutan. Sa pamamagitan
+    ng kamalayan, edukasyon, pakikilahok, at sama-samang
+    pagkilos, maaari tayong makatulong sa pangangalaga
+    ng mahalagang yamang ito.
+  </p>
+
+  <p>
+    Mula sa pagkakaroon ng kamalayan ay nabubuo ang
+    responsibilidad. Mula sa responsibilidad ay
+    nagkakaroon ng pagkilos. At sa pamamagitan ng
+    sama-samang pangangalaga, mapoprotektahan ang
+    Laguna de Bay para sa mga susunod pang henerasyon.
+  </p>
+</section>
+
+<section class="campaign" id="adbokasiya">
+  <h2>Aming mga Adbokasiya</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Laguna de Bye? Not on Our Watch: Stop the Bay-sura!</h3>
+
+      <p>
+        Ang maling pagtatapon ng basura mula sa mga
+        tahanan, negosyo, at gawaing pang-agrikultura
+        ay nakadaragdag sa polusyon sa ating mga daluyan
+        ng tubig at sa Laguna de Bay.
+      </p>
+
+      <p>
+        Ang ating lawa ay hindi isang higanteng basurahan.
+        At ang Laguna de Bay ay hindi kailanman dapat
+        maging "Laguna de Bye."
+      </p>
+
+      <p><strong>Mga dapat gawin:</strong></p>
+      <ul>
+        <li>Wastong pamamahala ng basura sa tahanan.</li>
+        <li>Pangangalaga sa mga estero at daluyan ng tubig.</li>
+        <li>Pagsuporta sa responsableng pamamahala ng basura.</li>
+      </ul>
+
+      <p><strong>LAGUNA DE BYE? HINDI NATIN HAHAYAAN.</strong></p>
+    </div>
+
+    <div class="card">
+      <h3>May Umaalingasaw, at Hindi Ito ang Kandule: Sagipin ang Ating Katubigan</h3>
+
+      <p>
+        Ang kalusugan ng Laguna de Bay ay mahalaga
+        sa mga mangingisda, komunidad, at mga organismong
+        umaasa sa lawa.
+      </p>
+
+      <p>
+        Layunin ng adbokasiyang ito na itaguyod ang
+        napapanatiling pangingisda, pangangalaga sa
+        katutubong mga organismo, at mga programang
+        nakabatay sa agham para sa pagkontrol sa mga
+        nagsasalakay na espesye.
+      </p>
+
+      <ul>
+        <li>Itaguyod ang responsableng pangingisda.</li>
+        <li>Protektahan ang mga katutubong espesye.</li>
+        <li>Bigyang-boses ang mga mangingisda.</li>
+        <li>Suportahan ang mga programang pangkonserbasyon.</li>
+      </ul>
+
+      <p><strong>ANG LAWA ANG BUMUBUHAY SA ATIN. HUWAG NATIN ITONG PABAYAAN.</strong></p>
+    </div>
+  </div>
+</section>
+
+<section id="kampanya">
+  <h2>Oplan Estero-Hero</h2>
+
+  <div class="highlight">
+    <h2>Ang malinis na lawa, nag-uumpisa sa tapat ng ating kalsada.</h2>
+    <p>
+      Ang mga estero, kanal, at iba pang daluyan ng tubig
+      ay magkakaugnay at maaaring magdala ng basura at
+      polusyon patungo sa Laguna de Bay.
+    </p>
+  </div>
+
+  <p>
+    Layunin ng Oplan Estero-Hero na hikayatin ang bawat
+    mamamayan na pangalagaan ang mga daluyan ng tubig
+    sa kanilang komunidad.
+  </p>
+
+  <div class="cards">
+    <div class="card">
+      <h3>1. Hanapin ang Iyong Estero</h3>
+      <p>Alamin ang mga estero at daluyan ng tubig sa inyong lugar.</p>
+    </div>
+
+    <div class="card">
+      <h3>2. Salain Muna</h3>
+      <p>Panatilihing malinis ang mga daluyan at pigilan ang pagpasok ng basura.</p>
+    </div>
+
+    <div class="card">
+      <h3>3. Linisin ang Daloy</h3>
+      <p>Makilahok sa mga ligtas at organisadong paglilinis ng komunidad.</p>
+    </div>
+
+    <div class="card">
+      <h3>4. Bantayan ang Katubigan</h3>
+      <p>Isumbong ang mga nakikitang ilegal na pagtatapon ng basura.</p>
+    </div>
+
+    <div class="card">
+      <h3>5. Panatilihin Itong Malinis</h3>
+      <p>Ipagpatuloy ang wastong pagtatapon ng basura at pangangalaga sa kapaligiran.</p>
+    </div>
+  </div>
+
+  <h3 style="color:#17613e; margin-top:30px;">Sino ang maaaring maging Estero-Hero?</h3>
+
+  <ul>
+    <li>Mga taong nagsasagawa ng wastong pagtatapon ng basura.</li>
+    <li>Mga taong nagpapanatiling malinis ang mga kanal at estero.</li>
+    <li>Mga boluntaryong nakikilahok sa paglilinis ng komunidad.</li>
+    <li>Mga naghihikayat sa kanilang mga kapitbahay.</li>
+    <li>Mga nagsusumbong ng ilegal na pagtatapon ng basura.</li>
+    <li>Mga sumusuporta sa mga programang pangkapaligiran ng barangay.</li>
+    <li>Mga nagtuturo sa kabataan tungkol sa pangangalaga ng kalikasan.</li>
+  </ul>
+
+  <div class="highlight">
+    <h2>MAGING ISANG ESTERO-HERO!</h2>
+    <p>OPLAN ESTERO-HERO — Filter First. Flow Clean. Protect the Bay.</p>
+  </div>
+</section>
+
+<section class="light" id="petisyon">
+  <h2>Panawagan para sa Pangangalaga ng Laguna de Bay</h2>
+
+  <p>
+    Ang Laguna de Bay ay higit pa sa pagiging pinakamalaking
+    lawa sa Pilipinas. Ito ay pinagkukunan ng pagkain,
+    kabuhayan, biodiversity, at likas na yaman para sa
+    hindi mabilang na mga pamayanang nakapaligid sa
+    mga katubigan nito.
+  </p>
+
+  <p>
+    Gayunman, patuloy na nahaharap ang lawa sa mga
+    pangkapaligirang suliraning dulot ng polusyon,
+    hindi wastong pamamahala ng basura, urbanisasyon,
+    mga gawaing industriyal at agrikultural, paghina
+    ng kalidad ng tubig, mga espesyeng nagsasalakay,
+    at iba pang mga panggigipit na dulot ng tao at
+    ng kapaligiran.
+  </p>
+
+  <p>
+    Ang mga hamong ito ay nakaaapekto hindi lamang
+    sa lawa mismo, kundi pati na rin sa mga tao at
+    pamayanang ang buhay at kabuhayan ay nakaugnay rito.
+  </p>
+
+  <p>
+    Naniniwala kami na ang pangangalaga sa Laguna de Bay
+    ay hindi maaaring maging pananagutan ng pamahalaan
+    lamang. Ito ay isang pinagsasaluhang pananagutan
+    ng mga komunidad, sambahayan, negosyo, magsasaka,
+    mangingisda, paaralan, organisasyon, lokal na
+    pamahalaan, mga pangkat pangkapaligiran, at bawat
+    indibidwal na nakikinabang mula sa lawa at sa mga
+    likas na yamang taglay nito.
+  </p>
+
+  <p>
+    Bilang The Laguna de Bay Conservation Steward,
+    nananawagan kami para sa sama-samang pagkilos
+    upang pangalagaan at panatilihin ang lawa para
+    sa kasalukuyan at mga susunod na salinlahi.
+  </p>
+</section>
+
+<section class="language-section">
+  <h2>Mas nais mo bang basahin sa English?</h2>
+  <p>
+    Maaari mong bisitahin ang aming English version
+    sa pamamagitan ng button sa ibaba.
+  </p>
+
+  <a class="language-button"
+     href="https://ldbconservation.github.io/LDBCS-website/">
+    READ IN ENGLISH
+  </a>
+</section>
+
+<footer>
+  <p><strong>The Laguna de Bay Conservation Steward</strong></p>
+  <p>City of Santa Rosa, Laguna</p>
+  <p>Para sa mas malinis at mas napapanatiling Laguna de Bay.</p>
+
+  <p style="margin-top:20px;">
+    <strong>Mga Tagasalin</strong><br>
+    BALON, MARY JANE G. — Punong Tagasalin<br>
+    BINAUHAN, KURT JOSH IAN D. — Tagasalin<br>
+    CARANZA, JOHN LLOYD A. — Tagasalin<br>
+    EDOS, ELISHA ANNE A. — Tagasalin<br>
+    MONTANO, DAVE AERON E. — Tagasalin<br>
+    PREMOR, JEROME DC. — Tagasalin<br>
+    ACUESTA, DULCE A. LPT, MaEd — Tagasuri ng Saling Filipino<br>
+    ALONTE, JENNILYN ALISON D. — Punong Opisyal ng Organisasyon
+  </p>
+
+  <p style="margin-top:20px;">
+    © The Laguna de Bay Conservation Steward
+  </p>
+</footer>
+
+</body>
+</html>
